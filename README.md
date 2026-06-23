@@ -6,6 +6,6 @@ A personal project by platonfokin2007-sys.
 
 This is my first GitHub project.
 
-## Geting Started
+## Getting Started
 
 Clone the repo and explore!
